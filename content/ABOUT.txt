@@ -1,0 +1,2 @@
+What the install makes from your discs: cars, courses, sounds and menus, a folder for each game. To install a game again, choose its file in Library; its folder is replaced when the new one is complete.
+The folder game is different: it has the game's own menu and pictures and came with the game. Leave it here.

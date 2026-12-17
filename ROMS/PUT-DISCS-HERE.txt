@@ -1,0 +1,10 @@
+Put the disc images of your own games in this folder, then run install-discs.
+
+  Gran Turismo 2
+  Gran Turismo     
+  Gran Turismo 3   
+  Gran Turismo 4   
+
+A .cue goes with its .bin files; a .iso is fine as it is. Folders inside this one are looked in too.
+These are the versions the game was made with. Another version of 1, 3 or 4 is tried; another Gran Turismo 2 is not.
+The images are only read. The game does not need them after the install.
