@@ -12,3 +12,6 @@
 /sounds/
 /*.log
 /game-error.txt
+
+!/content/game/
+/game.cfg
