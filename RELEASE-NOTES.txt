@@ -13,7 +13,16 @@ RACING
   brand parts. Easy keeps the opponents from before.
 - Endurance races are saved at pit stops, so you can continue later.
 - Pit lane fixes.
+- Manual gearbox: one press is one gear on every physics level. Holding the
+  button no longer skips gears.
 - For testing: bigger grids (up to 16) and rolling starts (Options, Debug).
+
+PARTS (GT AUTO)
+- Rev limiter: set your own redline, from 2,500 rpm lower to 500 higher.
+  The automatic shifts sooner with a lower one. Helps old muscle cars that
+  rev far past their power.
+- Torque camshafts: three stages from 14 makers. More torque at low revs,
+  less power at high revs and a lower redline.
 
 MUSIC
 - Songs from all four games, with the song name on screen.
