@@ -1,0 +1,57 @@
+WHAT'S NEW - December 20, 2026
+
+UPDATING
+- Put the new files over the old ones. Keep your content and saves folders.
+- You do not need to install your games again, for the music either.
+- Your careers carry over. Once you save in this version, do not go back
+  to the old one.
+
+RACING
+- A page before each race: car settings, automatic or manual, and the grid.
+  Quit Race goes back to it.
+- Easy, Normal and Hard (Options, Game). Opponents now run tuned cars with
+  brand parts. Easy keeps the opponents from before.
+- Endurance races are saved at pit stops, so you can continue later.
+- Pit lane fixes.
+- For testing: bigger grids (up to 16) and rolling starts (Options, Debug).
+
+MUSIC
+- Songs from all four games, with the song name on screen.
+- Next song: Select + R1. Previous: Select + L1. Keyboard: . and ,
+- Choose Artists, Game Music, My Music or Everything.
+- Put your own MP3, OGG, FLAC or WAV files in the music folder. The game
+  makes the folder at its first start and finds new files at the next one.
+- Select no longer hides the HUD. Use H or Options.
+
+CONTROLLERS
+- Vibration.
+- DualSense and DualShock 4 support on Windows without extra programs
+  (see Known issues).
+- Better controller support on Linux.
+
+MODS
+- New Mods tab in the Library: add or remove disc image mods such as A-Spec
+  and Spec II.
+- Export a car or track, edit it, check it and share it.
+
+GT2 SAVES
+- Import cars from more memory card files: .mcr, .mcd, .gme, .vmp, .mcs
+  and others. American saves, cars only.
+
+GRAPHICS
+- Picture quality: Auto, High, Medium or Low.
+- On Windows the game tries DirectX 12 first, then other graphics types if
+  that fails.
+- Softer track lights, and wheels no longer sink into the road.
+- Text no longer runs off the page.
+
+SOUND
+- Louder engines, and new crash, curb, grass, gravel, road and wind sounds.
+- New tire squeal for GT3 and GT4 cars.
+- Turbo whine removed. The blow-off stays.
+- Moving the mouse no longer makes a sound.
+
+KNOWN ISSUES
+- Opponents spin too often in the Master league Formula event.
+- DualSense and DualShock 4 have not been tested on real controllers yet.
+- Some of the rarer memory card files have not been tested with real saves.

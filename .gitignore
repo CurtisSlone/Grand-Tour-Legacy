@@ -15,3 +15,5 @@
 
 !/content/game/
 /game.cfg
+/music/*
+/on/
